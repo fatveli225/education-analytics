@@ -67,10 +67,8 @@ Pour atteindre ces objectifs, la démarche analytique a suivi les étapes suivan
 
 ## 📚 Livrables
 
-- `P1_01_notebook_nettoyage.ipynb` — Nettoyage et préparation des données  
-- `P1_02_notebook_exploratoire.ipynb` — Analyse exploratoire et visualisations  
-- (optionnel) `P1_03_modele_prediction.ipynb` — Modélisation et prédiction du niveau d’éducation  
-- Rapport final (`rapport_academy.pdf`) et présentation PowerPoint (`presentation_academy.pptx`)
+- `P2_01_notebook.ipynb` — Nettoyage et préparation des données/Analyse exploratoire et visualisations    
+- présentation PowerPoint (`presentation_academy.pptx`)
 
 ---
 
